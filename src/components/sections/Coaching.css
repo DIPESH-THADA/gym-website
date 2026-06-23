@@ -1,0 +1,131 @@
+.coaching {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  min-height: 780px;
+  background: #171916;
+  color: #fff;
+}
+
+.coach-image-wrap {
+  position: relative;
+  min-height: 700px;
+}
+
+.coach-image-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 70%, #171916);
+}
+
+.coach-image-wrap > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.floating-badge {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: 60px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px 24px;
+  background: var(--acid);
+  color: #181a16;
+}
+
+.floating-badge span {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.floating-badge strong {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.8rem;
+}
+
+.coach-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 570px;
+  padding: 90px 70px;
+}
+
+.coach-copy > p:not(.kicker) {
+  max-width: 500px;
+  margin: 32px 0 26px;
+  color: #b9bbb5;
+  line-height: 1.75;
+}
+
+.coach-copy ul {
+  display: grid;
+  gap: 15px;
+  margin: 0 0 34px;
+  padding: 0;
+  list-style: none;
+}
+
+.coach-copy li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #d6d8d1;
+  font-size: 0.83rem;
+}
+
+.coach-copy li svg {
+  color: var(--acid);
+}
+
+.coach-copy .button {
+  align-self: flex-start;
+}
+
+@media (max-width: 1050px) {
+  .coach-copy {
+    padding: 70px 40px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .coaching {
+    grid-template-columns: 1fr;
+  }
+
+  .coach-image-wrap {
+    min-height: 610px;
+  }
+
+  .coach-image-wrap::after {
+    background: linear-gradient(0deg, #171916, transparent 45%);
+  }
+
+  .coach-copy {
+    max-width: none;
+    padding: 25px 35px 85px;
+  }
+}
+
+@media (max-width: 600px) {
+  .coach-image-wrap {
+    min-height: 500px;
+  }
+
+  .floating-badge {
+    right: 17px;
+    bottom: 0;
+  }
+
+  .coach-copy {
+    padding-inline: 18px;
+  }
+}

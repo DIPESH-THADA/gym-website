@@ -1,0 +1,130 @@
+.schedule .split-heading > p {
+  color: #686b63;
+}
+
+.day-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: 58px;
+  border-bottom: 1px solid var(--line);
+}
+
+.day-tabs button {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 10px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #767970;
+  text-transform: uppercase;
+}
+
+.day-tabs span {
+  font-size: 0.77rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.day-tabs small {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.day-tabs button.active {
+  border-color: #829e14;
+  color: #1a1c18;
+}
+
+.schedule-row {
+  display: grid;
+  grid-template-columns: 110px 1.4fr 120px 110px 130px;
+  gap: 20px;
+  align-items: center;
+  min-height: 90px;
+  border-bottom: 1px solid var(--line);
+}
+
+.schedule-row time {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.class-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.class-name span {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.class-name small,
+.class-meta {
+  color: #777a71;
+  font-size: 0.74rem;
+}
+
+.class-meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.schedule-row .outline-button {
+  border-color: #33362f;
+  color: #2b2e28;
+}
+
+.schedule-row .outline-button:hover {
+  background: #252821;
+  color: #fff;
+}
+
+@media (max-width: 1050px) {
+  .schedule-row {
+    grid-template-columns: 90px 1fr 100px 120px;
+  }
+
+  .schedule-row .spots {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .day-tabs button {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .schedule-row {
+    grid-template-columns: 70px 1fr auto;
+    gap: 12px;
+    padding: 17px 0;
+  }
+
+  .schedule-row .class-meta {
+    display: none;
+  }
+
+  .schedule-row .outline-button {
+    min-height: 38px;
+    padding: 0 11px;
+    font-size: 0.6rem;
+  }
+
+  .schedule-row time {
+    font-size: 1.6rem;
+  }
+
+  .class-name span {
+    font-size: 1.1rem;
+  }
+}

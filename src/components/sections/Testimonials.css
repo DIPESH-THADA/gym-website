@@ -1,0 +1,79 @@
+.testimonial-grid {
+  align-items: end;
+}
+
+.testimonial-controls {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 45px;
+}
+
+.testimonial-controls button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+.testimonial-controls button:hover {
+  border-color: var(--acid);
+  color: var(--acid);
+}
+
+.testimonial-controls span {
+  color: #8f9289;
+  font-size: 0.67rem;
+}
+
+blockquote {
+  margin: 0;
+}
+
+.quote-mark {
+  height: 70px;
+  color: var(--acid);
+  font-family: Georgia, serif;
+  font-size: 7rem;
+  line-height: 1;
+}
+
+blockquote > p {
+  min-height: 180px;
+  margin-bottom: 32px;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(2.2rem, 4vw, 3.9rem);
+  font-weight: 600;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+blockquote footer {
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+blockquote footer strong {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+blockquote footer span {
+  margin-top: 3px;
+  color: #8e9188;
+  font-size: 0.7rem;
+}
+
+@media (max-width: 991.98px) {
+  .testimonial-grid {
+    gap: 65px;
+  }
+
+  .testimonial-grid blockquote > p {
+    min-height: 0;
+  }
+}

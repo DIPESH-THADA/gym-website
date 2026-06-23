@@ -1,0 +1,126 @@
+.facilities {
+  background: #e7e6df;
+}
+
+.facilities .split-heading > p {
+  color: #686b63;
+}
+
+.facilities h2 em {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #20221d;
+}
+
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 285px;
+  gap: 12px;
+  margin-top: 58px;
+}
+
+.facility-grid figure {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  background: #171916;
+  color: #fff;
+}
+
+.facility-grid .facility-wide {
+  grid-column: span 2;
+}
+
+.facility-grid .facility-tall {
+  grid-row: span 2;
+}
+
+.facility-grid img,
+.facility-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.facility-grid img {
+  object-fit: cover;
+  transition:
+    transform 500ms ease,
+    filter 500ms ease;
+}
+
+.facility-grid figure:nth-child(2) img,
+.facility-grid figure:nth-child(4) img,
+.facility-grid figure:nth-child(5) img {
+  filter: grayscale(0.18) contrast(1.08);
+}
+
+.facility-shade {
+  background: linear-gradient(0deg, rgba(8, 10, 7, 0.88), transparent 62%);
+}
+
+.facility-grid figure:hover img {
+  transform: scale(1.035);
+  filter: grayscale(0) contrast(1.02);
+}
+
+.facility-grid figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 24px;
+}
+
+.facility-grid figcaption > span {
+  color: var(--acid);
+  font-size: 0.62rem;
+  font-weight: 700;
+}
+
+.facility-grid figcaption div {
+  display: flex;
+  flex-direction: column;
+}
+
+.facility-grid figcaption strong {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.65rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.facility-grid figcaption small {
+  margin-top: 5px;
+  color: #b9bcb4;
+  font-size: 0.68rem;
+}
+
+@media (max-width: 991.98px) {
+  .facility-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .facility-grid .facility-wide {
+    grid-column: span 2;
+  }
+
+  .facility-grid .facility-tall {
+    grid-row: span 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .facility-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 260px;
+  }
+
+  .facility-grid .facility-wide {
+    grid-column: span 1;
+  }
+}

@@ -1,0 +1,150 @@
+.modal-backdrop {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(5, 7, 4, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.modal {
+  position: relative;
+  display: block;
+  width: min(540px, 100%);
+  max-height: calc(100svh - 40px);
+  overflow-y: auto;
+  padding: 48px;
+  background: #f1f0ea;
+  box-shadow: 12px 12px 0 var(--acid);
+}
+
+.modal-close {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #c9cac3;
+  background: transparent;
+}
+
+.modal h2 {
+  margin-bottom: 25px;
+  font-size: 3.7rem;
+}
+
+.selected-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  padding: 13px 15px;
+  background: #deddd6;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.lead-form {
+  display: grid;
+  gap: 16px;
+}
+
+.lead-form label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px;
+  color: #5f625a;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.lead-form input,
+.lead-form select {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 53px;
+  padding: 0 15px;
+  border: 1px solid #c9cac3;
+  border-radius: 0;
+  outline: 0;
+  background: #fff;
+  color: #1b1d19;
+}
+
+.lead-form input:focus,
+.lead-form select:focus {
+  border-color: var(--acid);
+}
+
+.lead-form small {
+  color: #83867e;
+  font-size: 0.62rem;
+  text-align: center;
+}
+
+.class-modal-copy > p {
+  color: #63665e;
+  line-height: 1.7;
+}
+
+.class-modal-copy ul {
+  display: grid;
+  gap: 15px;
+  margin: 0 0 34px;
+  padding: 0;
+  list-style: none;
+}
+
+.class-modal-copy li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #3f423c;
+  font-size: 0.83rem;
+}
+
+.class-modal-copy li svg {
+  color: #718900;
+}
+
+.success-state {
+  padding: 30px 0 10px;
+  text-align: center;
+}
+
+.success-state > div {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: var(--acid);
+}
+
+.success-state p {
+  max-width: 390px;
+  margin: 0 auto 28px;
+  color: #666960;
+  line-height: 1.7;
+}
+
+.success-state .outline-button {
+  width: auto;
+  padding-inline: 35px;
+}
+
+@media (max-width: 600px) {
+  .modal {
+    padding: 42px 24px 30px;
+    box-shadow: 7px 7px 0 var(--acid);
+  }
+
+  .modal h2 {
+    font-size: 3.1rem;
+  }
+}

@@ -1,0 +1,147 @@
+.programs {
+  padding-bottom: 130px;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 58px 0 30px;
+  overflow-x: auto;
+}
+
+.filter-tabs button {
+  flex: 0 0 auto;
+  padding: 11px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: #aeb1a8;
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.filter-tabs button.active {
+  border-color: var(--acid);
+  background: var(--acid);
+  color: #161814;
+}
+
+.program-grid {
+  min-height: 520px;
+}
+
+.program-card {
+  position: relative;
+  min-height: 520px;
+  overflow: hidden;
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.program-card img,
+.program-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.program-card img {
+  object-fit: cover;
+  filter: grayscale(0.35) contrast(1.06);
+  transition: 500ms ease;
+}
+
+.program-overlay {
+  background: linear-gradient(0deg, rgba(10, 12, 9, 0.97), rgba(10, 12, 9, 0.08) 72%);
+}
+
+.program-card:hover img {
+  transform: scale(1.04);
+  filter: grayscale(0) contrast(1.03);
+}
+
+.card-number {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.68rem;
+}
+
+.program-content {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 28px;
+}
+
+.program-content > p {
+  margin-bottom: 8px;
+  color: var(--acid);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.program-content h3 {
+  margin: 0;
+  font-size: 2.45rem;
+}
+
+.program-reveal {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: 400ms ease;
+}
+
+.program-card:hover .program-reveal,
+.program-card:focus-within .program-reveal {
+  max-height: 220px;
+  opacity: 1;
+}
+
+.program-reveal > span {
+  display: block;
+  margin-top: 17px;
+  color: #c9cbc5;
+  font-size: 0.78rem;
+  line-height: 1.65;
+}
+
+.program-reveal small {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 16px;
+  color: #aeb1a8;
+}
+
+.program-reveal button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 0 0 5px;
+  border: 0;
+  border-bottom: 1px solid var(--acid);
+  background: transparent;
+  color: var(--acid);
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .program-card {
+    min-height: 480px;
+  }
+
+  .program-reveal {
+    max-height: 220px;
+    opacity: 1;
+  }
+}

@@ -1,0 +1,127 @@
+.tools {
+  background:
+    linear-gradient(rgba(241, 240, 234, 0.96), rgba(241, 240, 234, 0.96)),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 79px,
+      rgba(0, 0, 0, 0.06) 80px
+    );
+}
+
+.tools h2 em {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #20221d;
+}
+
+.tools-intro {
+  max-width: 540px;
+  margin-top: 32px;
+  color: #63665e;
+  line-height: 1.75;
+}
+
+.bmi-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 34px;
+  background: #1b1d19;
+  color: #fff;
+  box-shadow: 20px 20px 0 #d8ff3e;
+}
+
+.bmi-title {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.bmi-title span {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.bmi-title small {
+  color: #9da097;
+}
+
+.bmi-card label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px;
+  color: #bdc0b8;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.bmi-card label span {
+  color: #777b72;
+}
+
+.bmi-card input {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 53px;
+  padding: 0 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0;
+  outline: 0;
+  background: #242721;
+  color: #fff;
+}
+
+.bmi-card input:focus {
+  border-color: var(--acid);
+}
+
+.bmi-card .button {
+  grid-column: 1 / -1;
+}
+
+.bmi-result {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.bmi-result strong {
+  color: var(--acid);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 3rem;
+}
+
+.bmi-result span {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.bmi-result small {
+  margin-top: 3px;
+  color: #8c9086;
+  font-weight: 400;
+}
+
+@media (max-width: 600px) {
+  .bmi-card {
+    grid-template-columns: 1fr;
+    padding: 25px;
+    box-shadow: 10px 10px 0 var(--acid);
+  }
+
+  .bmi-card label,
+  .bmi-card .button,
+  .bmi-result,
+  .bmi-title {
+    grid-column: 1;
+  }
+}
