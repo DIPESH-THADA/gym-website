@@ -1,16 +1,54 @@
-# React + Vite
+# Brothers Fitness
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A React-based fitness website built with Vite and Bootstrap. The interface is branded as Brothers Fitness and focuses on a responsive fitness-web experience.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This repository is part of **Dipesh Thada’s development portfolio**. It is documented to make the project’s purpose, technology choices, and local setup clear for recruiters, collaborators, and learners.
 
-## React Compiler
+## Technology
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Area | Implementation |
+| --- | --- |
+| Primary stack | React, JavaScript, Vite, Bootstrap |
+| Repository type | Web application / interface project |
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install the project dependencies and start the local development server.
+
+```bash
+git clone https://github.com/DIPESH-THADA/gym-website.git
+cd gym-website
+npm install
+npm run dev
+```
+
+## Available scripts
+
+| Script | Command |
+| --- | --- |
+| `dev` | `vite` |
+| `build` | `vite build` |
+| `lint` | `eslint .` |
+| `preview` | `vite preview` |
+
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| `src/` | Application source code and UI components. |
+| `public/` | Static files served by the application. |
+| `package.json` | Development scripts and dependency manifest. |
+
+## Development notes
+
+This documentation reflects the source currently committed to the repository. Before deploying or extending the project, review environment variables, dependency versions, and any external-service configuration referenced by the codebase.
+
+## Contributing
+
+This is a portfolio and learning project. Suggestions and improvements are welcome through a clearly described issue or pull request. Please keep changes focused, test affected functionality locally, and avoid committing secrets or generated dependency folders.
+
+## License
+
+No license file is currently included in this repository. Add an explicit license before treating the code as reusable by third parties.
